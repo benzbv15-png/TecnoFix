@@ -1,4 +1,4 @@
-# TecnoFix — Sistema de Gestión de Servicio Técnico (EFT DSY1102)
+# TecnoFix — Sistema de Gestión de Servicio Técnico 
 
 Aplicación de escritorio desarrollada en **Java 21 + JavaFX 21 + MySQL (JDBC)** bajo arquitectura **MVC + DAO/Repository** para gestionar órdenes de reparación de **Notebooks** y **Smartphones**.
 
